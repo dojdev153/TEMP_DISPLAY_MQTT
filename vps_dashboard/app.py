@@ -14,6 +14,8 @@ import paho.mqtt.client as mqtt
 from dotenv import load_dotenv
 from flask import Flask, Response, jsonify, render_template, stream_with_context
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 APP_HOST = os.getenv("HOST", "127.0.0.1")
